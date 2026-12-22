@@ -1,8 +1,8 @@
-version: 1.0.3
+version: 1.0.4
 files:
-  - url: Ledger Setup 1.0.3.exe
-    sha512: RhxbeWl4Lyl/va7jhKKmN2r3urDnjdnhvtmYIxpWAbDdHDtlIhaGsv39QGQr0Z0Ii+Wm3MQGoNZbw/zB7+VmBA==
-    size: 99380265
-path: Ledger Setup 1.0.3.exe
-sha512: RhxbeWl4Lyl/va7jhKKmN2r3urDnjdnhvtmYIxpWAbDdHDtlIhaGsv39QGQr0Z0Ii+Wm3MQGoNZbw/zB7+VmBA==
-releaseDate: '2026-11-26T06:01:41.216Z'
+  - url: Ledger Setup 1.0.4.exe
+    sha512: u/SnVAbc2fmRKHRBR2zgd1wzoUULmyH65qRTzUzzynkDLtNYHF5QHl9Ii1/YnRUWMOH+a4IbMi7AH0m6hQ0mLA==
+    size: 99384914
+path: Ledger Setup 1.0.4.exe
+sha512: u/SnVAbc2fmRKHRBR2zgd1wzoUULmyH65qRTzUzzynkDLtNYHF5QHl9Ii1/YnRUWMOH+a4IbMi7AH0m6hQ0mLA==
+releaseDate: '2026-12-22T06:46:46.320Z'
